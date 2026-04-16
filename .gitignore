@@ -1,0 +1,27 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# MLflow runs
+mlruns/
+notebooks/modulo7_mlops/mlruns/
+
+# Saved models and downloaded data
+saved_models/
+notebooks/modulo7_mlops/saved_models/
+data/
+notebooks/modulo6_redes_neurais_deep_learning/data/
+notebooks/modulo7_mlops/data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Scripts (optional: keep out of repo)
+scripts/
